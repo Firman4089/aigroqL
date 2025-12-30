@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant by firman</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <main class="chat-main">
+
+        <div class="header">
+            <div>
+                <span class="status-dot status-online"></span>
+                <strong>Groq Llama 3.1</strong>
+            </div>
+            <div id="apiStatus">フィルマン</div>
+        </div>
+
+        <div class="chat-container" id="chatContainer"></div>
+
+        <div class="input-section">
+            <div id="typingIndicator" class="typing">AI sedang berpikir...</div>
+            <div class="input-wrapper">
+                <textarea id="userInput" placeholder="Tanya sesuatu..." rows="1"></textarea>
+                <button id="sendBtn" disabled>Kirim</button>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
